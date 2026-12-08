@@ -1,0 +1,62 @@
+[
+{
+  "model": "mysite.post",
+  "pk": 1,
+  "fields": {
+    "title": "我的第一篇部落格",
+    "slug": "firstpost",
+    "body": "今天成功建立了我的第一個 Django 部落格網站，希望未來能夠在這裡分享更多生活與學習心得",
+    "pub_date": "2026-12-08T11:11:39.571Z"
+  }
+},
+{
+  "model": "mysite.post",
+  "pk": 2,
+  "fields": {
+    "title": "Python 學習心得",
+    "slug": "python",
+    "body": "Python 是一種容易入門的程式語言，可以應用於網頁開發、資料分析及人工智慧",
+    "pub_date": "2026-12-08T11:11:54.984Z"
+  }
+},
+{
+  "model": "mysite.post",
+  "pk": 3,
+  "fields": {
+    "title": "Django 框架介紹",
+    "slug": "django",
+    "body": "Django 是一個功能完整的 Python 網頁開發框架，提供資料庫管理、網址路由以及後台管理等功能",
+    "pub_date": "2026-12-08T11:12:09.970Z"
+  }
+},
+{
+  "model": "mysite.post",
+  "pk": 4,
+  "fields": {
+    "title": "大學生活紀錄",
+    "slug": "university",
+    "body": "在大學期間，除了學習專業知識，也希望透過實作累積更多程式設計經驗。",
+    "pub_date": "2026-12-08T11:12:22.525Z"
+  }
+},
+{
+  "model": "mysite.post",
+  "pk": 5,
+  "fields": {
+    "title": "未來的學習目標",
+    "slug": "future",
+    "body": "未來希望提升自己的網頁開發與資料庫管理能力，並將所學應用於實際專案中",
+    "pub_date": "2026-12-08T11:13:05.813Z"
+  }
+},
+{
+  "model": "mysite.post",
+  "pk": 6,
+  "fields": {
+    "title": "我的圖片分享",
+    "slug": "mypicture",
+    "body": "這是我想分享的一張圖片。\r\n<br>\r\n<img src=\"https://gcdnb.pbrd.co/images/TGJIAXfGtSKE.jpg\">",
+    "pub_date": "2026-12-08T12:10:06.867Z"
+  }
+}
+]
